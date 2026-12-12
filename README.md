@@ -2,6 +2,8 @@
 
 Hệ thống máy quay số may mắn sử dụng vi điều khiển **ESP32-S3**, hiển thị chính trên module LED 7 đoạn 4 số **V1729** (`4 × TM74HC595`), hiển thị phụ trên màn hình **TFT ST7789** (`240×240`, SPI), 3 nút nhấn điều khiển, 3 LED đơn hiệu ứng và âm thanh **I2S MAX98357A**.
 
+- **Video demo mạch thật:** https://drive.google.com/file/d/1UBsJiV1q0-xNs8QmkSI1fJGqSVsG08vh/view?usp=sharing
+
 ---
 
 ## 1. Tính năng chính
